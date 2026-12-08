@@ -1,0 +1,76 @@
+{
+  "tutto_il_periodo": {
+    "qualita": {
+      "feriale": {
+        "candele": 39270,
+        "volume_mediano_usdt_ora": 148319.0,
+        "movimento_medio_assoluto_pct": 0.1598,
+        "escursione_media_pct": 0.3724,
+        "candele_piatte_pct": 0.04
+      },
+      "weekend": {
+        "candele": 15740,
+        "volume_mediano_usdt_ora": 67780.0,
+        "movimento_medio_assoluto_pct": 0.0935,
+        "escursione_media_pct": 0.2404,
+        "candele_piatte_pct": 0.18
+      },
+      "rapporto_volume_weekend_su_feriale": 0.457
+    },
+    "inversione": {
+      "weekend_analizzati": 328,
+      "correlazione_weekend_vs_24h_dopo": -0.157,
+      "pendenza_regressione": -0.261,
+      "movimento_medio_assoluto_weekend_pct": 0.389,
+      "weekend_ampi_analizzati": 82,
+      "weekend_ampi_proseguiti_stessa_direzione_pct": 41.5,
+      "weekend_ampi_movimento_medio_dopo_pct": -0.246
+    }
+  },
+  "dal_2023": {
+    "qualita": {
+      "feriale": {
+        "candele": 24635,
+        "volume_mediano_usdt_ora": 192144.0,
+        "movimento_medio_assoluto_pct": 0.1581,
+        "escursione_media_pct": 0.3532,
+        "candele_piatte_pct": 0.0
+      },
+      "weekend": {
+        "candele": 9862,
+        "volume_mediano_usdt_ora": 77137.0,
+        "movimento_medio_assoluto_pct": 0.0855,
+        "escursione_media_pct": 0.2097,
+        "candele_piatte_pct": 0.0
+      },
+      "rapporto_volume_weekend_su_feriale": 0.401
+    },
+    "inversione": {
+      "weekend_analizzati": 205,
+      "correlazione_weekend_vs_24h_dopo": -0.103,
+      "pendenza_regressione": -0.171,
+      "movimento_medio_assoluto_weekend_pct": 0.422,
+      "weekend_ampi_analizzati": 51,
+      "weekend_ampi_proseguiti_stessa_direzione_pct": 35.3,
+      "weekend_ampi_movimento_medio_dopo_pct": -0.243
+    }
+  },
+  "volume_mediano_usdt_ora_per_anno": {
+    "2020": 8518.0,
+    "2021": 125545.0,
+    "2022": 97728.0,
+    "2023": 45867.0,
+    "2024": 69522.0,
+    "2025": 411599.0,
+    "2026": 525090.0
+  },
+  "candele_piatte_per_anno": {
+    "2020": 41,
+    "2021": 1,
+    "2022": 0,
+    "2023": 1,
+    "2024": 0,
+    "2025": 0,
+    "2026": 0
+  }
+}

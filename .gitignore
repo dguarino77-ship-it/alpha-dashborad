@@ -1,0 +1,39 @@
+# ===== SEGRETI: mai su GitHub =====
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+user_data/config.private.json
+user_data/config-private.json
+
+# ===== Python =====
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# ===== Freqtrade: dati e file generati =====
+user_data/data/
+user_data/logs/
+user_data/*.sqlite
+user_data/*.sqlite-*
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+user_data/backtest_results/*
+!user_data/backtest_results/.gitkeep
+user_data/hyperopt_results/*
+!user_data/hyperopt_results/.gitkeep
+user_data/plot/
+user_data/notebooks/
+user_data/freqaimodels/
+user_data/hyperopts/
+user_data/.last_result.json
+
+# ===== Frontend (fasi successive) =====
+node_modules/
+dist/
+
+# ===== Sistema =====
+.DS_Store

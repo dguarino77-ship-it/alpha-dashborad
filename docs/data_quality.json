@@ -1,0 +1,113 @@
+{
+  "1h": {
+    "timeframe": "1h",
+    "prima_candela": "2020-08-28T12:00:00+00:00",
+    "ultima_candela": "2026-12-08T09:00:00+00:00",
+    "anni": 6.28,
+    "anni_sufficienti": true,
+    "candele_presenti": 55010,
+    "candele_attese": 55030,
+    "candele_mancanti": 20,
+    "completezza_pct": 99.964,
+    "numero_buchi": 10,
+    "buchi_principali": [
+      {
+        "da": "2020-12-21T14:00:00+00:00",
+        "a": "2020-12-21T17:00:00+00:00",
+        "candele_mancanti": 4,
+        "ore": 4.0
+      },
+      {
+        "da": "2021-08-13T02:00:00+00:00",
+        "a": "2021-08-13T05:00:00+00:00",
+        "candele_mancanti": 4,
+        "ore": 4.0
+      },
+      {
+        "da": "2021-04-25T05:00:00+00:00",
+        "a": "2021-04-25T07:00:00+00:00",
+        "candele_mancanti": 3,
+        "ore": 3.0
+      },
+      {
+        "da": "2021-04-20T02:00:00+00:00",
+        "a": "2021-04-20T03:00:00+00:00",
+        "candele_mancanti": 2,
+        "ore": 2.0
+      },
+      {
+        "da": "2021-09-29T07:00:00+00:00",
+        "a": "2021-09-29T08:00:00+00:00",
+        "candele_mancanti": 2,
+        "ore": 2.0
+      },
+      {
+        "da": "2020-11-30T06:00:00+00:00",
+        "a": "2020-11-30T06:00:00+00:00",
+        "candele_mancanti": 1,
+        "ore": 1.0
+      },
+      {
+        "da": "2020-12-25T02:00:00+00:00",
+        "a": "2020-12-25T02:00:00+00:00",
+        "candele_mancanti": 1,
+        "ore": 1.0
+      },
+      {
+        "da": "2021-02-11T04:00:00+00:00",
+        "a": "2021-02-11T04:00:00+00:00",
+        "candele_mancanti": 1,
+        "ore": 1.0
+      },
+      {
+        "da": "2021-03-06T02:00:00+00:00",
+        "a": "2021-03-06T02:00:00+00:00",
+        "candele_mancanti": 1,
+        "ore": 1.0
+      },
+      {
+        "da": "2023-03-24T13:00:00+00:00",
+        "a": "2023-03-24T13:00:00+00:00",
+        "candele_mancanti": 1,
+        "ore": 1.0
+      }
+    ],
+    "doppioni": 0,
+    "fuori_ordine": 0,
+    "ohlc_incoerenti": 0,
+    "volume_zero": 6,
+    "candele_piatte": 43
+  },
+  "4h": {
+    "timeframe": "4h",
+    "prima_candela": "2020-08-28T12:00:00+00:00",
+    "ultima_candela": "2026-12-08T04:00:00+00:00",
+    "anni": 6.28,
+    "anni_sufficienti": true,
+    "candele_presenti": 13757,
+    "candele_attese": 13757,
+    "candele_mancanti": 0,
+    "completezza_pct": 100.0,
+    "numero_buchi": 0,
+    "buchi_principali": [],
+    "doppioni": 0,
+    "fuori_ordine": 0,
+    "ohlc_incoerenti": 0,
+    "volume_zero": 0,
+    "candele_piatte": 0
+  },
+  "coerenza_1h_4h": {
+    "blocchi_confrontati": 13744,
+    "blocchi_diversi": 1,
+    "date_blocchi_diversi": [
+      "2020-09-19T04:00:00+00:00"
+    ],
+    "differenza_massima_pct": {
+      "open": 0.413625,
+      "high": 0.0,
+      "low": 0.0,
+      "close": 0.0
+    },
+    "coerenti": true
+  }
+}
